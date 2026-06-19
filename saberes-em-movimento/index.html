@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Saberes em Movimento - Painel</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+  body { font-family: 'Inter', sans-serif; }
+  .gradient-bg { background: linear-gradient(135deg, #065f46 0%, #047857 50%, #059669 100%); }
+  .card-hover { transition: all 0.3s ease; }
+  .card-hover:hover { transform: translateY(-4px); box-shadow: 0 20px 40px rgba(0,0,0,0.1); }
+</style>
+</head>
+<body class="bg-gray-50 min-h-screen">
+
+<!-- Header -->
+<header class="gradient-bg text-white shadow-lg">
+  <div class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
+    <div class="flex items-center gap-3">
+      <div class="bg-white/20 p-2 rounded-lg"><i class="fas fa-seedling text-2xl"></i></div>
+      <div>
+        <h1 class="text-xl md:text-2xl font-bold">Saberes em Movimento</h1>
+        <p class="text-xs md:text-sm text-emerald-100">Semeando Ciência em Escolas Públicas do Território Velho Chico</p>
+      </div>
+    </div>
+    <div class="flex items-center gap-3">
+      <div class="w-10 h-10 bg-amber-400 rounded-full flex items-center justify-center font-bold text-emerald-900">CG</div>
+    </div>
+  </div>
+</header>
+
+<div class="max-w-7xl mx-auto px-4 py-6 grid grid-cols-1 lg:grid-cols-12 gap-6">
+
+  <!-- Sidebar com Links -->
+  <aside class="lg:col-span-3">
+    <div class="bg-white rounded-xl shadow-md p-4 sticky top-4">
+      <h3 class="font-bold text-gray-700 mb-3 flex items-center gap-2">
+        <i class="fas fa-sitemap text-emerald-600"></i> Navegação
+      </h3>
+      <nav class="space-y-1">
+        <a href="index.html" class="block w-full text-left px-3 py-2 rounded-lg bg-emerald-100 text-emerald-800 font-bold transition flex items-center gap-3">
+          <i class="fas fa-home text-emerald-600 w-5"></i> Painel Geral
+        </a>
+        <a href="equipes.html" class="block w-full text-left px-3 py-2 rounded-lg hover:bg-emerald-50 transition flex items-center gap-3">
+          <i class="fas fa-users text-emerald-600 w-5"></i> Equipes
+        </a>
+        <a href="mural.html" class="block w-full text-left px-3 py-2 rounded-lg hover:bg-emerald-50 transition flex items-center gap-3">
+          <i class="fas fa-bullhorn text-emerald-600 w-5"></i> Mural de Avisos
+        </a>
+        <a href="tarefas.html" class="block w-full text-left px-3 py-2 rounded-lg hover:bg-emerald-50 transition flex items-center gap-3">
+          <i class="fas fa-tasks text-emerald-600 w-5"></i> Tarefas
+        </a>
+        <a href="calendario.html" class="block w-full text-left px-3 py-2 rounded-lg hover:bg-emerald-50 transition flex items-center gap-3">
+          <i class="fas fa-calendar-alt text-emerald-600 w-5"></i> Calendário
+        </a>
+        <a href="documentos.html" class="block w-full text-left px-3 py-2 rounded-lg hover:bg-emerald-50 transition flex items-center gap-3">
+          <i class="fas fa-folder-open text-emerald-600 w-5"></i> Documentos
+        </a>
+        <a href="chat.html" class="block w-full text-left px-3 py-2 rounded-lg hover:bg-emerald-50 transition flex items-center gap-3">
+          <i class="fas fa-comments text-emerald-600 w-5"></i> Chat Geral
+        </a>
+      </nav>
+
+      <div class="mt-6 p-4 bg-emerald-50 rounded-lg">
+        <h4 class="font-bold text-emerald-800 text-sm mb-2"> Status do Projeto</h4>
+        <div class="space-y-2 text-xs">
+          <div class="flex justify-between"><span>Oficinas realizadas</span><span class="font-bold">12/20</span></div>
+          <div class="w-full bg-emerald-200 rounded-full h-2"><div class="bg-emerald-600 h-2 rounded-full" style="width:60%"></div></div>
+          <div class="flex justify-between mt-2"><span>Escolas atendidas</span><span class="font-bold">8</span></div>
+          <div class="flex justify-between"><span>Alunos impactados</span><span class="font-bold">342</span></div>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="lg:col-span-9 space-y-6">
+    <div class="bg-white rounded-xl shadow-md p-6 mb-6">
+      <h2 class="text-2xl font-bold text-gray-800 mb-2">Bem-vindo(a), Coordenação Geral! 👋</h2>
+      <p class="text-gray-600">Aqui está um resumo das atividades do projeto Saberes em Movimento.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-4 mb-6">
+      <a href="equipes.html" class="bg-white rounded-xl shadow-md p-5 card-hover border-l-4 border-emerald-500">
+        <div class="flex justify-between items-start">
+          <div><p class="text-sm text-gray-500">Equipes Ativas</p><p class="text-3xl font-bold text-gray-800">5</p></div>
+          <i class="fas fa-users text-emerald-500 text-2xl"></i>
+        </div>
+      </a>
+      <a href="tarefas.html" class="bg-white rounded-xl shadow-md p-5 card-hover border-l-4 border-amber-500">
+        <div class="flex justify-between items-start">
+          <div><p class="text-sm text-gray-500">Tarefas Pendentes</p><p class="text-3xl font-bold text-gray-800">7</p></div>
+          <i class="fas fa-clipboard-list text-amber-500 text-2xl"></i>
+        </div>
+      </a>
+      <a href="calendario.html" class="bg-white rounded-xl shadow-md p-5 card-hover border-l-4 border-blue-500">
+        <div class="flex justify-between items-start">
+          <div><p class="text-sm text-gray-500">Próximo Evento</p><p class="text-lg font-bold text-gray-800">15/12</p></div>
+          <i class="fas fa-calendar text-blue-500 text-2xl"></i>
+        </div>
+      </a>
+      <a href="chat.html" class="bg-white rounded-xl shadow-md p-5 card-hover border-l-4 border-purple-500">
+        <div class="flex justify-between items-start">
+          <div><p class="text-sm text-gray-500">Mensagens</p><p class="text-3xl font-bold text-gray-800">23</p></div>
+          <i class="fas fa-envelope text-purple-500 text-2xl"></i>
+        </div>
+      </a>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <div class="bg-white rounded-xl shadow-md p-6">
+        <h3 class="font-bold text-gray-800 mb-4 flex items-center gap-2"><i class="fas fa-bolt text-amber-500"></i> Atividades Recentes</h3>
+        <div class="space-y-3">
+          <div class="flex gap-3 p-3 bg-emerald-50 rounded-lg">
+            <i class="fas fa-check-circle text-emerald-600 mt-1"></i>
+            <div><p class="text-sm font-semibold">Oficina de Ciências realizada</p><p class="text-xs text-gray-600">Equipe de Laboratório • 2 dias atrás</p></div>
+          </div>
+          <div class="flex gap-3 p-3 bg-blue-50 rounded-lg">
+            <i class="fas fa-upload text-blue-600 mt-1"></i>
+            <div><p class="text-sm font-semibold">Novo material didático enviado</p><p class="text-xs text-gray-600">Equipe de Produção Gráfica • 3 dias atrás</p></div>
+          </div>
+          <div class="flex gap-3 p-3 bg-purple-50 rounded-lg">
+            <i class="fas fa-map-marker-alt text-purple-600 mt-1"></i>
+            <div><p class="text-sm font-semibold">Visita técnica agendada</p><p class="text-xs text-gray-600">Equipe de Campo • 5 dias atrás</p></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-xl shadow-md p-6">
+        <h3 class="font-bold text-gray-800 mb-4 flex items-center gap-2"><i class="fas fa-exclamation-triangle text-amber-500"></i> Pendências Urgentes</h3>
+        <div class="space-y-3">
+          <div class="p-3 border-l-4 border-red-500 bg-red-50 rounded">
+            <p class="text-sm font-semibold text-red-800">Relatório mensal de atividades</p>
+            <p class="text-xs text-red-700">Vence em 3 dias • Coordenação Geral</p>
+          </div>
+          <div class="p-3 border-l-4 border-amber-500 bg-amber-50 rounded">
+            <p class="text-sm font-semibold text-amber-800">Prestação de contas - novembro</p>
+            <p class="text-xs text-amber-700">Vence em 7 dias • Equipe de Organização</p>
+          </div>
+          <div class="p-3 border-l-4 border-blue-500 bg-blue-50 rounded">
+            <p class="text-sm font-semibold text-blue-800">Confirmação de escola para oficina</p>
+            <p class="text-xs text-blue-700">Vence em 10 dias • Equipe de Campo</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+
+<footer class="bg-gray-800 text-white mt-12 py-6">
+  <div class="max-w-7xl mx-auto px-4 text-center">
+    <p class="text-sm">© 2024 Saberes em Movimento - IF Baiano | Território Velho Chico</p>
+  </div>
+</footer>
+
+</body>
+</html>

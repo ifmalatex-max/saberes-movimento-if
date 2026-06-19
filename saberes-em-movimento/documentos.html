@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Saberes em Movimento - Documentos</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+  body { font-family: 'Inter', sans-serif; }
+  .gradient-bg { background: linear-gradient(135deg, #065f46 0%, #047857 50%, #059669 100%); }
+</style>
+</head>
+<body class="bg-gray-50 min-h-screen">
+
+<header class="gradient-bg text-white shadow-lg">
+  <div class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
+    <div class="flex items-center gap-3">
+      <div class="bg-white/20 p-2 rounded-lg"><i class="fas fa-seedling text-2xl"></i></div>
+      <div>
+        <h1 class="text-xl md:text-2xl font-bold">Saberes em Movimento</h1>
+        <p class="text-xs md:text-sm text-emerald-100">Central de Documentos</p>
+      </div>
+    </div>
+    <a href="index.html" class="bg-white/20 hover:bg-white/30 px-4 py-2 rounded-lg transition text-sm"><i class="fas fa-arrow-left"></i> Voltar</a>
+  </div>
+</header>
+
+<div class="max-w-7xl mx-auto px-4 py-6 grid grid-cols-1 lg:grid-cols-12 gap-6">
+
+  <aside class="lg:col-span-3">
+    <div class="bg-white rounded-xl shadow-md p-4 sticky top-4">
+      <h3 class="font-bold text-gray-700 mb-3 flex items-center gap-2"><i class="fas fa-sitemap text-emerald-600"></i> Navegação</h3>
+      <nav class="space-y-1">
+        <a href="index.html" class="block w-full text-left px-3 py-2 rounded-lg hover:bg-emerald-50 transition flex items-center gap-3"><i class="fas fa-home text-emerald-600 w-5"></i> Painel Geral</a>
+        <a href="equipes.html" class="block w-full text-left px-3 py-2 rounded-lg hover:bg-emerald-50 transition flex items-center gap-3"><i class="fas fa-users text-emerald-600 w-5"></i> Equipes</a>
+        <a href="mural.html" class="block w-full text-left px-3 py-2 rounded-lg hover:bg-emerald-50 transition flex items-center gap-3"><i class="fas fa-bullhorn text-emerald-600 w-5"></i> Mural de Avisos</a>
+        <a href="tarefas.html" class="block w-full text-left px-3 py-2 rounded-lg hover:bg-emerald-50 transition flex items-center gap-3"><i class="fas fa-tasks text-emerald-600 w-5"></i> Tarefas</a>
+        <a href="calendario.html" class="block w-full text-left px-3 py-2 rounded-lg hover:bg-emerald-50 transition flex items-center gap-3"><i class="fas fa-calendar-alt text-emerald-600 w-5"></i> Calendário</a>
+        <a href="documentos.html" class="block w-full text-left px-3 py-2 rounded-lg bg-emerald-100 text-emerald-800 font-bold transition flex items-center gap-3"><i class="fas fa-folder-open text-emerald-600 w-5"></i> Documentos</a>
+        <a href="chat.html" class="block w-full text-left px-3 py-2 rounded-lg hover:bg-emerald-50 transition flex items-center gap-3"><i class="fas fa-comments text-emerald-600 w-5"></i> Chat Geral</a>
+      </nav>
+    </div>
+  </aside>
+
+  <main class="lg:col-span-9 space-y-6">
+    <div class="bg-white rounded-xl shadow-md p-6 mb-6">
+      <h2 class="text-2xl font-bold text-gray-800 mb-2"> Central de Documentos</h2>
+      <p class="text-gray-600">Acesse relatórios, manuais e materiais do projeto.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+      <div class="bg-white rounded-xl shadow-md p-6">
+        <h3 class="font-bold text-gray-700 mb-4 flex items-center gap-2"><i class="fas fa-file-alt text-emerald-600"></i> Documentos Oficiais</h3>
+        <div class="space-y-2">
+          <div class="flex items-center gap-3 p-3 bg-gray-50 rounded-lg hover:bg-emerald-50 transition cursor-pointer">
+            <i class="fas fa-file-pdf text-red-500 text-xl"></i>
+            <div class="flex-1"><p class="text-sm font-semibold">Manual Operacional do Projeto</p><p class="text-xs text-gray-500">PDF • 2.4 MB</p></div>
+            <i class="fas fa-download text-emerald-600"></i>
+          </div>
+          <div class="flex items-center gap-3 p-3 bg-gray-50 rounded-lg hover:bg-emerald-50 transition cursor-pointer">
+            <i class="fas fa-file-excel text-green-600 text-xl"></i>
+            <div class="flex-1"><p class="text-sm font-semibold">Planilha Financeira 2024</p><p class="text-xs text-gray-500">XLSX • 856 KB</p></div>
+            <i class="fas fa-download text-emerald-600"></i>
+          </div>
+          <div class="flex items-center gap-3 p-3 bg-gray-50 rounded-lg hover:bg-emerald-50 transition cursor-pointer">
+            <i class="fas fa-file-word text-blue-600 text-xl"></i>
+            <div class="flex-1"><p class="text-sm font-semibold">Relatório Mensal - Novembro</p><p class="text-xs text-gray-500">DOCX • 1.2 MB</p></div>
+            <i class="fas fa-download text-emerald-600"></i>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-xl shadow-md p-6">
+        <h3 class="font-bold text-gray-700 mb-4 flex items-center gap-2"><i class="fas fa-book text-blue-600"></i> Materiais Didáticos</h3>
+        <div class="space-y-2">
+          <div class="flex items-center gap-3 p-3 bg-gray-50 rounded-lg hover:bg-blue-50 transition cursor-pointer">
+            <i class="fas fa-file-pdf text-red-500 text-xl"></i>
+            <div class="flex-1"><p class="text-sm font-semibold">Cartilha "Ciências no Velho Chico"</p><p class="text-xs text-gray-500">PDF • 5.1 MB</p></div>
+            <i class="fas fa-download text-blue-600"></i>
+          </div>
+          <div class="flex items-center gap-3 p-3 bg-gray-50 rounded-lg hover:bg-blue-50 transition cursor-pointer">
+            <i class="fas fa-images text-purple-600 text-xl"></i>
+            <div class="flex-1"><p class="text-sm font-semibold">Jogo Didático - Arquivos Gráficos</p><p class="text-xs text-gray-500">ZIP • 12.3 MB</p></div>
+            <i class="fas fa-download text-blue-600"></i>
+          </div>
+          <div class="flex items-center gap-3 p-3 bg-gray-50 rounded-lg hover:bg-blue-50 transition cursor-pointer">
+            <i class="fas fa-file-powerpoint text-orange-600 text-xl"></i>
+            <div class="flex-1"><p class="text-sm font-semibold">Apresentação Oficinas Itinerantes</p><p class="text-xs text-gray-500">PPTX • 3.7 MB</p></div>
+            <i class="fas fa-download text-blue-600"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+
+<footer class="bg-gray-800 text-white mt-12 py-6">
+  <div class="max-w-7xl mx-auto px-4 text-center">
+    <p class="text-sm">© 2024 Saberes em Movimento - IF Baiano | Território Velho Chico</p>
+  </div>
+</footer>
+
+</body>
+</html>

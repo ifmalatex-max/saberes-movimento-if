@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Saberes em Movimento - Tarefas</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+  body { font-family: 'Inter', sans-serif; }
+  .gradient-bg { background: linear-gradient(135deg, #065f46 0%, #047857 50%, #059669 100%); }
+</style>
+</head>
+<body class="bg-gray-50 min-h-screen">
+
+<header class="gradient-bg text-white shadow-lg">
+  <div class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
+    <div class="flex items-center gap-3">
+      <div class="bg-white/20 p-2 rounded-lg"><i class="fas fa-seedling text-2xl"></i></div>
+      <div>
+        <h1 class="text-xl md:text-2xl font-bold">Saberes em Movimento</h1>
+        <p class="text-xs md:text-sm text-emerald-100">Gestão de Tarefas</p>
+      </div>
+    </div>
+    <a href="index.html" class="bg-white/20 hover:bg-white/30 px-4 py-2 rounded-lg transition text-sm"><i class="fas fa-arrow-left"></i> Voltar</a>
+  </div>
+</header>
+
+<div class="max-w-7xl mx-auto px-4 py-6 grid grid-cols-1 lg:grid-cols-12 gap-6">
+
+  <aside class="lg:col-span-3">
+    <div class="bg-white rounded-xl shadow-md p-4 sticky top-4">
+      <h3 class="font-bold text-gray-700 mb-3 flex items-center gap-2"><i class="fas fa-sitemap text-emerald-600"></i> Navegação</h3>
+      <nav class="space-y-1">
+        <a href="index.html" class="block w-full text-left px-3 py-2 rounded-lg hover:bg-emerald-50 transition flex items-center gap-3"><i class="fas fa-home text-emerald-600 w-5"></i> Painel Geral</a>
+        <a href="equipes.html" class="block w-full text-left px-3 py-2 rounded-lg hover:bg-emerald-50 transition flex items-center gap-3"><i class="fas fa-users text-emerald-600 w-5"></i> Equipes</a>
+        <a href="mural.html" class="block w-full text-left px-3 py-2 rounded-lg hover:bg-emerald-50 transition flex items-center gap-3"><i class="fas fa-bullhorn text-emerald-600 w-5"></i> Mural de Avisos</a>
+        <a href="tarefas.html" class="block w-full text-left px-3 py-2 rounded-lg bg-emerald-100 text-emerald-800 font-bold transition flex items-center gap-3"><i class="fas fa-tasks text-emerald-600 w-5"></i> Tarefas</a>
+        <a href="calendario.html" class="block w-full text-left px-3 py-2 rounded-lg hover:bg-emerald-50 transition flex items-center gap-3"><i class="fas fa-calendar-alt text-emerald-600 w-5"></i> Calendário</a>
+        <a href="documentos.html" class="block w-full text-left px-3 py-2 rounded-lg hover:bg-emerald-50 transition flex items-center gap-3"><i class="fas fa-folder-open text-emerald-600 w-5"></i> Documentos</a>
+        <a href="chat.html" class="block w-full text-left px-3 py-2 rounded-lg hover:bg-emerald-50 transition flex items-center gap-3"><i class="fas fa-comments text-emerald-600 w-5"></i> Chat Geral</a>
+      </nav>
+    </div>
+  </aside>
+
+  <main class="lg:col-span-9 space-y-6">
+    <div class="bg-white rounded-xl shadow-md p-6 mb-6">
+      <h2 class="text-2xl font-bold text-gray-800 mb-2">✅ Gestão de Tarefas</h2>
+      <p class="text-gray-600">Acompanhe e atribua tarefas às equipes.</p>
+    </div>
+
+    <div class="bg-white rounded-xl shadow-md p-6 mb-6">
+      <h3 class="font-bold text-gray-700 mb-3">Nova Tarefa</h3>
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-3">
+        <input type="text" id="tarefaTitulo" placeholder="Descrição da tarefa" class="md:col-span-2 px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-emerald-500 focus:outline-none">
+        <select id="tarefaEquipe" class="px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-emerald-500 focus:outline-none">
+          <option>Equipe de Campo</option>
+          <option>Equipe de Laboratório</option>
+          <option>Equipe de Organização</option>
+          <option>Equipe de Produção</option>
+        </select>
+        <input type="date" id="tarefaPrazo" class="px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-emerald-500 focus:outline-none">
+      </div>
+      <button onclick="adicionarTarefa()" class="mt-3 bg-emerald-600 hover:bg-emerald-700 text-white px-6 py-2 rounded-lg transition">
+        <i class="fas fa-plus"></i> Adicionar Tarefa
+      </button>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+      <div class="bg-white rounded-xl shadow-md p-4">
+        <h4 class="font-bold text-gray-700 mb-3 flex items-center gap-2">
+          <span class="w-3 h-3 bg-amber-500 rounded-full"></span> Pendentes
+        </h4>
+        <div id="tarefasPendentes" class="space-y-2">
+          <div class="p-3 bg-amber-50 rounded-lg border-l-4 border-amber-500">
+            <p class="text-sm font-semibold">Preparar kit de experimentos</p>
+            <p class="text-xs text-gray-600">Laboratório • 15/12</p>
+          </div>
+          <div class="p-3 bg-amber-50 rounded-lg border-l-4 border-amber-500">
+            <p class="text-sm font-semibold">Confirmar transporte</p>
+            <p class="text-xs text-gray-600">Organização • 12/12</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-xl shadow-md p-4">
+        <h4 class="font-bold text-gray-700 mb-3 flex items-center gap-2">
+          <span class="w-3 h-3 bg-blue-500 rounded-full"></span> Em Andamento
+        </h4>
+        <div class="space-y-2">
+          <div class="p-3 bg-blue-50 rounded-lg border-l-4 border-blue-500">
+            <p class="text-sm font-semibold">Produzir cartilhas educativas</p>
+            <p class="text-xs text-gray-600">Produção Gráfica • 18/12</p>
+          </div>
+          <div class="p-3 bg-blue-50 rounded-lg border-l-4 border-blue-500">
+            <p class="text-sm font-semibold">Mapear escolas do território</p>
+            <p class="text-xs text-gray-600">Campo • 20/12</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-xl shadow-md p-4">
+        <h4 class="font-bold text-gray-700 mb-3 flex items-center gap-2">
+          <span class="w-3 h-3 bg-emerald-500 rounded-full"></span> Concluídas
+        </h4>
+        <div class="space-y-2">
+          <div class="p-3 bg-emerald-50 rounded-lg border-l-4 border-emerald-500">
+            <p class="text-sm font-semibold line-through">Relatório de novembro</p>
+            <p class="text-xs text-gray-600">Coordenação • 30/11</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+
+<script>
+function adicionarTarefa() {
+  const titulo = document.getElementById('tarefaTitulo').value;
+  const equipe = document.getElementById('tarefaEquipe').value;
+  const prazo = document.getElementById('tarefaPrazo').value;
+  if (!titulo) { alert('Descreva a tarefa!'); return; }
+  const container = document.getElementById('tarefasPendentes');
+  container.innerHTML += `
+    <div class="p-3 bg-amber-50 rounded-lg border-l-4 border-amber-500">
+      <p class="text-sm font-semibold">${titulo}</p>
+      <p class="text-xs text-gray-600">${equipe} • ${prazo || 'Sem prazo'}</p>
+    </div>`;
+  document.getElementById('tarefaTitulo').value = '';
+}
+</script>
+
+<footer class="bg-gray-800 text-white mt-12 py-6">
+  <div class="max-w-7xl mx-auto px-4 text-center">
+    <p class="text-sm">© 2024 Saberes em Movimento - IF Baiano | Território Velho Chico</p>
+  </div>
+</footer>
+
+</body>
+</html>
